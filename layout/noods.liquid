@@ -31,6 +31,9 @@
       <a class="site-header__logo" href="{% if request.page_type == 'index' %}#hero{% else %}{{ home_url }}{% endif %}" aria-label="{% if request.page_type == 'index' %}NOODS — back to top{% else %}NOODS home{% endif %}">
         <img src="{{ 'noods-logo.png' | asset_url }}" alt="NOODS" />
       </a>
+      <button class="site-header__cart site-header__instagram" id="instagram-btn" type="button" aria-label="Play the NOODS video">
+        {{- 'icon-instagram.svg' | inline_asset_content -}}
+      </button>
     </header>
     <nav class="site-menu" id="site-menu" hidden>
       <a href="{{ home_url }}#products">Instant Noodles</a>
@@ -47,6 +50,27 @@
   </button>
 
   {% render 'noods-signup-modal' %}
+
+  <div class="modal video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="NOODS video" hidden>
+    <div class="modal__backdrop" id="video-modal-backdrop"></div>
+    <div class="modal__dialog video-modal__dialog">
+      <button class="modal__close" id="video-modal-close" type="button" aria-label="Close video">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6L6 18"/>
+        </svg>
+      </button>
+      <video
+        class="video-modal__player"
+        id="video-modal-player"
+        playsinline
+        controls
+        loop
+        preload="metadata"
+      >
+        <source src="{{ 'noods-hero-video.mp4' | asset_url }}" type="video/mp4" />
+      </video>
+    </div>
+  </div>
 
   <script src="{{ 'noods.js' | asset_url }}" defer></script>
 </body>

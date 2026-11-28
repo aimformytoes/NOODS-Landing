@@ -97,6 +97,7 @@
 
   function openModal() {
     setMenuOpen(false);
+    closeVideoModal();
     lastFocused = document.activeElement;
     modal.hidden = false;
     document.body.style.overflow = 'hidden';
@@ -197,8 +198,52 @@
   if (modalClose) modalClose.addEventListener('click', closeModal);
   if (modalBackdrop) modalBackdrop.addEventListener('click', closeModal);
 
+  const videoModal = document.getElementById('video-modal');
+  const videoPlayer = document.getElementById('video-modal-player');
+  const videoModalClose = document.getElementById('video-modal-close');
+  const videoModalBackdrop = document.getElementById('video-modal-backdrop');
+  const instagramBtn = document.getElementById('instagram-btn');
+
+  function openVideoModal() {
+    if (!videoModal || !videoPlayer) return;
+    setMenuOpen(false);
+    if (modal && !modal.hidden) closeModal();
+    videoModal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    const heroVideo = document.querySelector('.hero__video');
+    if (heroVideo) heroVideo.pause();
+    videoPlayer.muted = false;
+    try {
+      videoPlayer.currentTime = 0;
+    } catch (err) {}
+    const pending = videoPlayer.play();
+    if (pending && typeof pending.catch === 'function') {
+      pending.catch(function () {
+        videoPlayer.muted = true;
+        videoPlayer.play().catch(function () {});
+      });
+    }
+  }
+
+  function closeVideoModal() {
+    if (!videoModal || !videoPlayer || videoModal.hidden) return;
+    videoPlayer.pause();
+    videoModal.hidden = true;
+    if (!modal || modal.hidden) document.body.style.overflow = '';
+    const heroVideo = document.querySelector('.hero__video');
+    if (heroVideo) heroVideo.play().catch(function () {});
+  }
+
+  if (instagramBtn) instagramBtn.addEventListener('click', openVideoModal);
+  if (videoModalClose) videoModalClose.addEventListener('click', closeVideoModal);
+  if (videoModalBackdrop) videoModalBackdrop.addEventListener('click', closeVideoModal);
+
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
+    if (videoModal && !videoModal.hidden) {
+      closeVideoModal();
+      return;
+    }
     if (modal && !modal.hidden) {
       closeModal();
       return;
