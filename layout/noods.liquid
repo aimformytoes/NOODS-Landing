@@ -11,9 +11,22 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="{{ canonical_url }}" />
   <meta property="og:image" content="https:{{ 'noods-logo.png' | asset_url }}" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Roboto+Slab:wght@700;900&display=swap" rel="stylesheet" />
+  <style>
+    @font-face {
+      font-family: 'Darumadrop One';
+      src: url({{ 'darumadrop-one.woff2' | asset_url }}) format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Milky Nice';
+      src: url({{ 'milky-nice.woff2' | asset_url }}) format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+  </style>
   {{ 'noods.css' | asset_url | stylesheet_tag }}
   {{ content_for_header }}
 </head>
