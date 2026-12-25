@@ -51,11 +51,11 @@
     const large = narrow
       ? Math.min(240, Math.max(1, headerW * 0.58))
       : Math.min(300, Math.max(1, headerW * 0.48));
-    const compact = narrow ? Math.min(70, headerW * 0.28) : Math.min(82, headerW * 0.22);
+    const compact = narrow ? Math.min(100, headerW * 0.36) : Math.min(118, headerW * 0.28);
     const layoutH = img.offsetHeight || img.getBoundingClientRect().height;
     if (!layoutH) return null;
-    const compactH = narrow ? 42 : 46;
-    const largeH = layoutH + (narrow ? 6 : 8);
+    const compactH = narrow ? 60 : 68;
+    const largeH = layoutH * 0.5 + (narrow ? 16 : 20);
     const hero = document.querySelector('.hero');
     if (hero) hero.style.paddingTop = Math.max(0, largeH - compactH).toFixed(2) + 'px';
     return {
