@@ -48,8 +48,10 @@
     if (!img || !header) return null;
     const headerW = header.clientWidth;
     const narrow = window.matchMedia('(max-width: 640px)').matches;
-    const large = Math.min(640, Math.max(1, headerW - 8));
-    const compact = narrow ? Math.min(132, headerW * 0.58) : Math.min(156, headerW * 0.46);
+    const large = narrow
+      ? Math.min(240, Math.max(1, headerW * 0.58))
+      : Math.min(300, Math.max(1, headerW * 0.48));
+    const compact = narrow ? Math.min(70, headerW * 0.28) : Math.min(82, headerW * 0.22);
     const layoutH = img.offsetHeight || img.getBoundingClientRect().height;
     if (!layoutH) return null;
     const compactH = narrow ? 42 : 46;

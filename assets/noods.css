@@ -208,7 +208,7 @@ a {
   justify-self: center;
   align-self: center;
   z-index: 2;
-  width: min(156px, 46%);
+  width: min(82px, 22%);
   min-width: 0;
   line-height: 0;
 }
@@ -232,12 +232,12 @@ a {
   top: 0;
   left: 0;
   right: 0;
-  height: calc(min(640px, 100vw - 8px) * 300 / 1429 + 8px);
+  height: calc(min(300px, 48vw) * 893 / 1600 + 8px);
   overflow: visible;
 }
 
 .site-nav--home + .hero {
-  padding-top: calc(min(640px, 100vw - 8px) * 300 / 1429 - 38px);
+  padding-top: calc(min(300px, 48vw) * 893 / 1600 - 38px);
 }
 
 .site-nav--home .site-header__menu,
@@ -261,7 +261,7 @@ a {
   left: 50%;
   bottom: 0;
   z-index: 2;
-  width: min(640px, calc(100% - 8px));
+  width: min(300px, 48vw);
   transform: translateX(-50%);
   /* The layout box stays full size while the picture scales. Only the
      visible logo should take the tap, so the menu and cart stay clickable. */
@@ -273,6 +273,7 @@ a {
   transform-origin: center bottom;
   pointer-events: auto;
   will-change: transform;
+  filter: drop-shadow(0 8px 18px rgba(17, 17, 17, 0.28));
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -2106,7 +2107,7 @@ a {
 }
 
 .footer__logo-img {
-  height: 52px;
+  height: 80px;
   width: auto;
   margin: 0 auto 10px;
   object-fit: contain;
@@ -2292,12 +2293,12 @@ a {
 }
 
 .modal__dialog:has(#modal-success:not([hidden])) .modal__logo-img {
-  height: 56px;
+  height: 72px;
   margin-bottom: 0;
 }
 
 .modal__logo-img {
-  height: 40px;
+  height: 56px;
   width: auto;
   margin: 0 auto 8px;
   object-fit: contain;
@@ -2913,7 +2914,7 @@ a {
   }
 
   .site-header__logo {
-    width: min(132px, 58%);
+    width: min(70px, 28%);
   }
 
   .site-nav--home {
@@ -2921,11 +2922,15 @@ a {
   }
 
   .site-nav--home .site-header {
-    height: calc(min(640px, 100vw - 8px) * 300 / 1429 + 6px);
+    height: calc(min(240px, 58vw) * 893 / 1600 + 6px);
   }
 
   .site-nav--home + .hero {
-    padding-top: calc(min(640px, 100vw - 8px) * 300 / 1429 - 36px);
+    padding-top: calc(min(240px, 58vw) * 893 / 1600 - 36px);
+  }
+
+  .site-nav--home .site-header__logo {
+    width: min(240px, 58vw);
   }
 
   .site-nav--home .site-header__menu {
@@ -3176,7 +3181,7 @@ a {
   }
 
   .footer__logo-img {
-    height: 46px;
+    height: 68px;
   }
 
   .footer__tagline {

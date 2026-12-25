@@ -28,8 +28,8 @@
       <button class="site-header__menu" id="site-menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
         <span class="site-header__lines" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
-      <a class="site-header__logo" href="{% if request.page_type == 'index' %}#hero{% else %}{{ home_url }}{% endif %}" aria-label="{% if request.page_type == 'index' %}NOODS — back to top{% else %}NOODS home{% endif %}">
-        <img src="{{ 'noods-logo.png' | asset_url }}" alt="NOODS" />
+      <a class="site-header__logo" href="{% if request.page_type == 'index' %}#hero{% else %}{{ home_url }}{% endif %}" aria-label="{% if request.page_type == 'index' %}send noods — back to top{% else %}send noods home{% endif %}">
+        <img src="{{ 'noods-logo.png' | asset_url }}" alt="send noods" width="1600" height="893" />
       </a>
       <button class="site-header__cart site-header__instagram" id="instagram-btn" type="button" aria-label="Play the NOODS video">
         {{- 'icon-instagram.svg' | inline_asset_content -}}
