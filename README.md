@@ -94,7 +94,7 @@ Other modal settings in `js/checkout-config.js`: `submitLabel`,
 
 | File | Description |
 |------|-------------|
-| `assets/LOGO.png` | Official NOODS logo |
+| `assets/LOGO.png` | Official send noods logo |
 | `assets/Background.jpeg` | Noodle pattern background |
 | `assets/Girls mascot NOODS.png` | Official mascot illustration |
 | `assets/hero-video.mp4` | Hero background video |

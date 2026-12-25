@@ -152,7 +152,7 @@ a {
 }
 
 .site-logo img {
-  height: clamp(36px, 6vw, 50px);
+  height: clamp(44px, 7vw, 58px);
   width: auto;
   object-fit: contain;
   filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
@@ -340,7 +340,7 @@ a {
 }
 
 .hero__logo {
-  width: min(820px, 98vw);
+  width: min(320px, 70vw);
   height: auto;
   object-fit: contain;
   filter: drop-shadow(0 16px 48px rgba(17, 17, 17, 0.32));
@@ -1311,7 +1311,7 @@ a {
 }
 
 .footer__logo-img {
-  height: 36px;
+  height: 72px;
   width: auto;
   margin: 0 auto 8px;
   object-fit: contain;
@@ -1473,7 +1473,7 @@ a {
 }
 
 .modal__logo-img {
-  height: 48px;
+  height: 56px;
   width: auto;
   margin: 0 auto 16px;
   object-fit: contain;
@@ -1776,7 +1776,7 @@ a {
   }
 
   .site-logo img {
-    height: 36px;
+    height: 44px;
   }
 
   .hero {
@@ -1796,7 +1796,7 @@ a {
   }
 
   .hero__logo {
-    width: min(540px, 96vw);
+    width: min(240px, 72vw);
   }
 
   .hero__cta {
