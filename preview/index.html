@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover" />
+  <title>NOODS draft preview — fonts</title>
+  <link rel="stylesheet" href="noods.css" />
+  <style>
+    .draft-banner {
+      position: sticky;
+      top: 0;
+      z-index: 400;
+      background: #111;
+      color: #FFE45A;
+      font-family: 'Milky Nice', system-ui, sans-serif;
+      font-size: 0.85rem;
+      text-align: center;
+      padding: 8px 16px;
+      letter-spacing: 0.02em;
+    }
+  </style>
+</head>
+<body>
+  <p class="draft-banner">Draft preview only — sendnoods.org is unchanged until you publish.</p>
+  <div class="site-bg" aria-hidden="true"></div>
+  <div class="site-nav site-nav--home">
+    <header class="site-header">
+      <button class="site-header__menu" id="site-menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+        <span class="site-header__lines" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <a class="site-header__logo" href="#hero" aria-label="send noods — back to top">
+        <img src="/__cursor/assets/noods-logo.png" alt="send noods" width="1600" height="893" />
+      </a>
+    </header>
+    <nav class="site-menu" id="site-menu" hidden>
+      <a href="#products">Instant Noodles</a>
+      <a href="#flavors">Meet the Flavors</a>
+      <a href="#founder-story">How NOODS Started</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <section class="hero" id="hero">
+    <div class="hero__media">
+      <video class="hero__video" autoplay loop muted playsinline>
+        <source src="/__cursor/assets/noods-hero-video.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="hero__cta">
+      <button class="btn btn--hero" type="button">
+        <span class="btn__label">Be the First to Try</span>
+      </button>
+    </div>
+  </section>
+
+  <div class="page-content">
+    <section class="products" id="products">
+      <div class="container">
+        <header class="section-header products__header">
+          <div class="products__header-stack">
+            <div class="products__noodle-box" data-noodle-border>
+              <svg class="products__noodle-loop" aria-hidden="true" focusable="false">
+                <path class="products__noodle-loop__fill" />
+                <path class="products__noodle-loop__shadow" fill="none" />
+                <path class="products__noodle-loop__body" fill="none" />
+                <path class="products__noodle-loop__highlight" fill="none" />
+              </svg>
+              <div class="products__noodle-box__panel">
+                <h2 class="section-title products__title">
+                  <span class="products__title-line">Instant Noodles</span>
+                  <span class="products__title-line">Made Better</span>
+                  <span class="products__title-line">For Your Gut</span>
+                </h2>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <div class="products__grid product-reveal is-visible">
+          <article class="product-card float-card">
+            <button class="product-card__flip" type="button">
+              <span class="product-card__inner">
+                <span class="product-card__face product-card__face--front">
+                  <span class="product-card__icon" aria-hidden="true">
+                    <img class="product-card__icon-img" src="/__cursor/assets/noods-icon-gut.png" alt="" width="72" height="72" />
+                  </span>
+                  <h3 class="product-card__title">Gut Friendly</h3>
+                </span>
+              </span>
+            </button>
+          </article>
+          <article class="product-card float-card">
+            <button class="product-card__flip" type="button">
+              <span class="product-card__inner">
+                <span class="product-card__face product-card__face--front">
+                  <span class="product-card__icon" aria-hidden="true">
+                    <img class="product-card__icon-img" src="/__cursor/assets/noods-icon-leaf.png" alt="" width="72" height="72" />
+                  </span>
+                  <h3 class="product-card__title">Clean Ingredients</h3>
+                </span>
+              </span>
+            </button>
+          </article>
+          <article class="product-card float-card">
+            <button class="product-card__flip" type="button">
+              <span class="product-card__inner">
+                <span class="product-card__face product-card__face--front">
+                  <span class="product-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 72 72" width="72" height="72">
+                      <path d="M28 20 L44 20 L42 12 L30 12 Z" fill="#D99A55" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>
+                      <rect x="26" y="20" width="20" height="38" rx="5" fill="#F8E7C8" stroke="#111" stroke-width="2.5"/>
+                      <circle cx="32" cy="32" r="2.2" fill="#5A3424"/>
+                      <circle cx="40" cy="38" r="2" fill="#5A3424"/>
+                      <circle cx="34" cy="46" r="2.2" fill="#5A3424"/>
+                    </svg>
+                  </span>
+                  <h3 class="product-card__title">Lower Sodium</h3>
+                </span>
+              </span>
+            </button>
+          </article>
+          <article class="product-card float-card">
+            <button class="product-card__flip" type="button">
+              <span class="product-card__inner">
+                <span class="product-card__face product-card__face--front">
+                  <span class="product-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 72 72" width="72" height="72">
+                      <path d="M4 16 Q16 4 28 16 T52 16 T68 16" fill="none" stroke="#4A90D9" stroke-width="3.2" stroke-linecap="round"/>
+                      <path d="M4 32 Q16 20 28 32 T52 32 T68 32" fill="none" stroke="#4A90D9" stroke-width="3.2" stroke-linecap="round"/>
+                      <path d="M4 48 Q16 36 28 48 T52 48 T68 48" fill="none" stroke="#4A90D9" stroke-width="3.2" stroke-linecap="round"/>
+                    </svg>
+                  </span>
+                  <h3 class="product-card__title">Air-Dried, Not Fried</h3>
+                </span>
+              </span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="flavors" id="flavors">
+      <div class="container">
+        <header class="section-header flavors__header">
+          <div class="products__noodle-box" data-noodle-border>
+            <svg class="products__noodle-loop" aria-hidden="true" focusable="false">
+              <path class="products__noodle-loop__fill" />
+              <path class="products__noodle-loop__shadow" fill="none" />
+              <path class="products__noodle-loop__body" fill="none" />
+              <path class="products__noodle-loop__highlight" fill="none" />
+            </svg>
+            <div class="products__noodle-box__panel">
+              <h2 class="flavors__title">Meet the Flavors</h2>
+            </div>
+          </div>
+        </header>
+        <div class="flavors__carousel">
+          <div class="flavors__stage">
+            <button class="flavor-cup" type="button" data-flavor="0">
+              <div class="flavor-cup__pop">
+                <img src="/__cursor/assets/noods-flavor-hot-and-spicy.png" alt="Hot and Spicy" width="1200" height="794" />
+              </div>
+            </button>
+            <button class="flavor-cup" type="button" data-flavor="1">
+              <div class="flavor-cup__pop">
+                <img src="/__cursor/assets/noods-flavor-savoury-beef.png" alt="Savoury Beef" width="1200" height="830" />
+              </div>
+            </button>
+            <button class="flavor-cup" type="button" data-flavor="2">
+              <div class="flavor-cup__pop">
+                <img src="/__cursor/assets/noods-flavor-chicken-broth.png" alt="Chicken Broth" width="1200" height="815" />
+              </div>
+            </button>
+          </div>
+          <div class="flavors__controls">
+            <button class="flavors__arrow" type="button">&larr;</button>
+            <p class="flavors__name">Hot and Spicy</p>
+            <button class="flavors__arrow" type="button">&rarr;</button>
+          </div>
+          <div class="flavors__cta-row">
+            <button class="btn flavors__cta" type="button">Be the First to Try</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="founder-story" id="founder-story">
+      <div class="container">
+        <div class="founder-story__box">
+          <header class="founder-story__header">
+            <h2 class="founder-story__title">How NOODS Started</h2>
+            <p class="founder-story__intro">A college-night craving, a gut-health rabbit hole, and three cartoon girls later — better noodles were born.</p>
+          </header>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer-signup">
+      <div class="footer-signup__noodle products__noodle-box" data-noodle-border>
+        <svg class="products__noodle-loop" aria-hidden="true" focusable="false">
+          <path class="products__noodle-loop__fill" />
+          <path class="products__noodle-loop__shadow" fill="none" />
+          <path class="products__noodle-loop__body" fill="none" />
+          <path class="products__noodle-loop__highlight" fill="none" />
+        </svg>
+        <div class="products__noodle-box__panel footer-signup__panel">
+          <h2 class="footer-signup__title">We are currently PRE-LAUNCH.</h2>
+          <p class="footer-signup__copy">Sign up to get info on our journey and launch details! No spam, just the good stuff.</p>
+          <form class="footer-signup__form">
+            <div class="footer-signup__fields">
+              <div class="form-group">
+                <label class="form-label" for="footer-name">Name</label>
+                <input class="form-input" type="text" id="footer-name" placeholder="Your name" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="footer-email">Email</label>
+                <input class="form-input" type="email" id="footer-email" placeholder="you@email.com" />
+              </div>
+              <button class="btn btn--primary footer-signup__submit" type="button">Sign up</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" id="contact">
+      <div class="container footer__inner">
+        <img class="footer__logo-img" src="/__cursor/assets/noods-logo-on-dark.png" alt="send noods" width="1600" height="893" />
+        <p class="footer__tagline">Prebiotic Instant Noodles</p>
+        <p class="footer__copy">&copy; 2026 NOODS. All rights reserved.</p>
+        <p class="footer__contact">
+          Contact us for anything!
+          <a href="mailto:Amy@noodsnoods.com">Amy@noodsnoods.com</a>
+        </p>
+        <img class="footer__girls" src="/__cursor/assets/noods-mascot-girls.png" alt="The three NOODS characters" width="1374" height="503" />
+      </div>
+    </footer>
+  </div>
+
+  <script src="noods.js" defer></script>
+</body>
+</html>
